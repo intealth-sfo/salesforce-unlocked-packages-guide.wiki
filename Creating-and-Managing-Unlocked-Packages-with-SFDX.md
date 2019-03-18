@@ -37,7 +37,7 @@ Use dependencies instead
 * LATEST: assign the latest version of the package
 
 **Package Installation Key:**
-* ensures security of the metadata within the package. Authorized Users are then provided the key
+* ensures the security of the metadata within the package. Authorized Users are then provided the key
 * Provide -k (installation key) when running `sfdx force:package:version:create`. This key must be supplied when installing the package in an org.
 * Installation keys can be changed by running `sfdx force:package:version:update`
 
@@ -65,19 +65,19 @@ Use dependencies instead
 
 
 ## Best Practices
-* Include the -tag option when you use the p`ackage:version:create` and `package:version:update` commands. This option helps you keep your version-control system tags in sync with specific package versions.
+* Include the -tag option when you use the `package:version:create` and `package:version:update` commands. This option helps you keep your version-control system tags in sync with specific package versions.
 * Keep your sfdx-project.json populated with important information such as versions, name, build, aliases, etc. This is your source of truth for all packages.
-* use -wait when creating package versions. This helps you avoid the process of having to run sfdx `force:version:report:creat`e in order to view your package's status.
+* use -wait when creating package versions. This helps you avoid the process of having to run sfdx `force:version:report:create` in order to view your package's status.
 * Don't version every little feature or change. Your org has a maximum number of package commands you can run.
 * Avoid namespaces if you aren't accustomed to them
 * Specify PermissionSets within your packages
 * Refer to the [CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm) when running sfdx commands
-* Adapt a robust .forceignore file to avoid pulling down unwanted metadata
-* Have developers religously refer to the Metadata Coverage Report to avoid packaging metadata this is incompatible with packaging.
+* Adopt a robust .forceignore file to avoid pulling down unwanted metadata
+* Have developers religiously refer to the Metadata Coverage Report to avoid packaging metadata this is incompatible with packaging.
 
 ***
 
-## Package Errors I Encountered
+## Common Package Errors and Fixes
 **The package ID or Alias ID is invalid OR The subscriber version ID or package version ID isn't defined**
 * The package version ids may be specific to a DevHub that does not allow them to be installed in another company's environments. This can happen on open source projects where the package IDs and version IDs are listed in the packageAliases section of open source SFDX projects
 * To fix this, you would need to remove all of the IDs of packages and versions you have not created, and re-package them for yourself. Add your own IDs to the local sfdx-project.json
@@ -96,10 +96,10 @@ Use dependencies instead
 * It fixed itself when I edited the contents within the package directory folder, and then restarted VScode.I assume it's because a path is considered empty / doesn't have enough contents for a proper package.
 
 **Expected path**
-* This error occured when I tried to version a package, and the path I referred to was different than the path in the sfdx-project.json file. It has to be exactly the same. I refereed "./forceapp1" in my command, however in the file, it was just "forceapp1" without the "./"
+* This error occurred when I tried to version a package, and the path I referred to was different than the path in the sfdx-project.json file. It has to be exactly the same. I refereed "./forceapp1" in my command, however, in the file, it was just "forceapp1" without the "./"
 
 Package Root directory empty
-* This occurred when I created a package, and the folder for the package directory was empty. When I created an empty file inside of the directory folder, and entered in a few random lines of cold, the error went away.
+* This occurred when I created a package, and the folder for the package directory was empty. When I created an empty file inside of the directory and entered in a few random lines of cold, the error went away.
 
 ***
 For Questions and Collaboration: [Chatter Page](https://success.salesforce.com/ProfileView?u=0053A00000EDjmFQAT)
