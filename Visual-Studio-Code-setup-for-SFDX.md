@@ -14,6 +14,9 @@ To get started, log in to the Dev Hub using the CLI, so you’re authorized to c
 
 # Resources
 
+
 **Note:** A good template to use when making a project from scratch: https://github.com/sfdx-isv/sfdx-falcon-template
+
+* [Salesforce Visual Studio Code Extensions Home Page](https://developer.salesforce.com/tools/extension_vscode)
 
 -- Valerie Belova
