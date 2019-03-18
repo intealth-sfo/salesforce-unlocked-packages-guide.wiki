@@ -8,3 +8,7 @@ Azure Boards -  Work tracking with boards, backlogs, team dashboards, and custom
 Azure Test Plans -  All-in-one planned and exploratory testing solution.
 Visual Studio Code - IDE used in tandem with Salesforce DX plugin to write edit, and deploy code into the repos.
 
+### Collaborators
+Valerie Belova
+Dhaval Herulawa
+Mike Mocarski
