@@ -11,6 +11,9 @@ Visual Studio Code is the preferred editor for editing code with SFDX. Visual St
 1. One it has been installed, and setup, navigate to Extensions and download and install the Salesforce extension pack.
 To get started, log in to the Dev Hub using the CLI, so you’re authorized to create scratch orgs. You can use `sfdx force:auth:web:login` to log in to various orgs
 
+
+# Resources
+
 **Note:** A good template to use when making a project from scratch: https://github.com/sfdx-isv/sfdx-falcon-template
 
 -- Valerie Belova
