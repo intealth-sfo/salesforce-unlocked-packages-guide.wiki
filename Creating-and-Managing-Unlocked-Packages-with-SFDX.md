@@ -1,10 +1,12 @@
 # SFDX Unlocked Package Creation and Management
 
+SFDX Unlocked Packages unlock the ability to divide your Salesforce org into small packages that you can version and deploy independently.
+
 A package is a container that holds your application components. It allows you to deploy metadata to your org, and organizes metadata within your org.
 
 Packages allow for iterative base development. There's flexibility using changes, and metadata can easily be versioned.
 
-> "Source Code as the Source of Truth"
+> Unlocked Packages enable "Source Code as the Source of Truth"
 
 ## Breaking up your "Happy Soup"
 **"Base" package:**
