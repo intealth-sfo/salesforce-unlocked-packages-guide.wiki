@@ -8,7 +8,7 @@ After you convert from source format to metadata format and package metadata fro
 * can’t determine a minimal deployment package to generate, so it deploys everything.
 * used for moving metadata to sandboxes and production orgs, not scratch orgs
 
-**`sfdx force mdapi:deploy`**
+**`sfdx force:mdapi:deploy`**
 * same toolset as a changeset to deploy data, so it has the same requirements and features (rollback on error for example) and may run tests before allowing the data to be deployed. The data for this needs to be in MDAPI format (converted from DX via the `force:source:convert` command) as it will look at what is in the package.xml file to determine what is supposed to be deployed.
 * Since not everything can be put into a package yet, you may need to deploy some things via the MDAPI after you install a package
 * **Note**: To support the needs of continuous integration and automated systems, the — rollbackonerror parameter of the `force:mdapi:deploy `command defaults to true.
