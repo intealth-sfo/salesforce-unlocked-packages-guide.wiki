@@ -1,6 +1,8 @@
 # Why
 
-Visual Studio Code is the preferred editor for editing code with SFDX. Visual Studio Code is a free editor and offers many plugins. 
+Visual Studio Code is the preferred editor for editing code with SFDX. Visual Studio Code is a free editor and offers many plugins.
+
+When working with SFDX you'll do development in a Scratch Org which is an empty Salesforce Environment, unlike a sandbox, the Scratch Org will have no data in it, so you'll want to script that in. 
 
 Visual Studio Code will be used by both developers and QA staff.
 
@@ -10,8 +12,8 @@ Visual Studio Code will be used by both developers and QA staff.
    1. Move the slider to enable Dev Hub and G2P Packaging
 1. Download and Install Visual Studio Code
    * https://code.visualstudio.com/download
-1. One it has been installed, and setup, navigate to Extensions and download and install the official [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode#overview).
-1. Log into the Dev Hub using the CLI, so you’re authorized to create scratch orgs. You can use `sfdx force:auth:web:login` to log in to various orgs
+1. Install the official [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode#overview) into Visual Studio Code.
+1.  From a command prompt in Visual Studio Code issue `sfdx force:auth:web:login` to log into the Dev Hub using the CLI, which will authorize you to create scratch orgs. 
 
 
 # Resources
