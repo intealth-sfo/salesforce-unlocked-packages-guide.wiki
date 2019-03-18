@@ -8,7 +8,10 @@ Packages allow for iterative base development. There's flexibility using changes
 
 > Unlocked Packages enable "Source Code as the Source of Truth"
 
-## Breaking up your "Happy Soup"
+## SFDX Unlocked Package Strategy: Breaking up your "Happy Soup"
+
+The following provides guidance on how to organize the org into SFDX Packages:
+
 **"Base" package:**
 * Common interfaces
 * Responsible for standard Salesforce SObjects
@@ -26,6 +29,7 @@ Packages allow for iterative base development. There's flexibility using changes
 **Things that don't work**
 * Shared metadata
 * Shared Objects
+Use dependencies instead
 
 ## Creating and Configuring Unlocked Package
 **Package Version Numbers:**
