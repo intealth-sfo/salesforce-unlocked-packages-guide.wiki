@@ -10,5 +10,5 @@ Visual Studio Code - IDE used in tandem with Salesforce DX plugin to write edit,
 
 ### Collaborators
 * Valerie Belova
-* Dhaval Herulawa
+* Dhaval Heruwala
 * Mike Mocarski
