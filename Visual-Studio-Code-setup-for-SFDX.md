@@ -1,6 +1,6 @@
 # Set up Visual Studio with Salesforce DX
-1. Setup [Dev Hub](https://developer.salesforce.com/docs/atlas.en-us.216.0.sfdx_setup.meta/sfdx_setup/sfdx_setup_enable_devhub.htm)and G2P in your salesforce edition
-   1. Navigate to setup > Settings > Development > Dev Hub
+1. Setup [Dev Hub](https://developer.salesforce.com/docs/atlas.en-us.216.0.sfdx_setup.meta/sfdx_setup/sfdx_setup_enable_devhub.htm) and G2P in your salesforce edition
+   1. Navigate to Setup > Settings > Development > Dev Hub
    1. Move the slider to enable Dev Hub and G2P Packaging
 1. Download and Install Visual Studio Code
    * https://code.visualstudio.com/download
