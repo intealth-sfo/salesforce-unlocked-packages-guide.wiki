@@ -1,11 +1,33 @@
-# Parallel Development in Salesforce: A Modern Approach Documentation
+# Parallel Development in Salesforce: A Modern Approach
 ![](https://cdn-images-1.medium.com/max/1000/1*dNdoI053nW-sGvf7e1ZkVQ.jpeg)
 
-Each package "project" is going to contain its own sfdx-project.json file. If for example, you are a developer in Repo2, and you're working on Package2 for the project. Your Package2 could be dependent on Package1, which is housed in a different repo, and controlled by a different developer.
+Salesforce Supports 3 Different Development Models:
+
+* Org Development Model
+  * Source of Truth - Production Org 
+* Change Set Development Model
+  * Source of Truth - Combination of Metadata in the environment and last build of the changeset
+* Package Development Model
+  * Source of Truth -  Metadata in the Package Project (VCS)
+
+For larger and more complex Salesforce development efforts, an approach to support well-established software development best practices is needed. Some of these best practices include modular packages and continuous integration and continuous deployment (CI/CD).
+
+## Packages as Projects
+
+The codebase of the Salesforce org should be broken into multiple projects, this allows each project to be worked on independently.
+
+### Package Structure
+
+**Configuration File**
+
+Each package "project" needs to contain its own sfdx-project.json file. If for example, you are a developer in Repo2, and you're working on Package2 for the project. Your Package2 could be dependent on Package1, which is housed in a different repo, and controlled by a different developer.
+
+**Loading Sequence**
 
 When you create a new scratch org, you need to install all of the dependencies into the scratch org first, then you push the data for the package. DX will recognize that it only needs to track the data of a certain package with the push/pull since the other data are part of other packages. This does require that the other packages are actually built into packages before working on this (using the `force:package:version:create` command).
 
-## The Best Way to Adjust the sfdx-project.json File for Dependent Packages:
+## Configuring the sfdx-project.json File for Dependent Packages
+
 You simply need to tell the Package2 that it depends on the Package1 in the sfdx-project.json file that defines the package.
 
 1. Create Package2 in its project using `sfdx:force:package:create` command, and specify its path and settings assuming all of the code exists. List Package1 as a dependency. 
@@ -20,5 +42,9 @@ Even within a package, each programmer would create a branch of the VCS and then
 It's important to create a 'base' package that contains all of the things that will need to be shared across the other parts and the dependent packages on top of that(Package1). Each subsequent package would have its own repository. In the base package would be any custom objects that are needed and any custom fields for standard objects that relate to the widgets. Also, **include permission sets that provide access to the data**. Then you can build the Package2 and Package3 packages and define that they depend on the base package (since that is where the data is defined). In the Package2 and Package3, you would add any code, workflows, lightning applications, components, etc that are needed to provide service for widgets. This allows you to work on Package2 and Package3 independently and install/removed/update each in production as needed without working about stepping on each other's toes.
 
 The great thing about Salesforce DX, is that packages are released independently, and are stored in the Org. Packages can be accessed and used by developers that don't have access to the source code.
+
+# Resources
+
+* [SFDX Package Development Model Trail](https://trailhead.salesforce.com/content/learn/modules/sfdx_dev_model)
 
 -- Valerie Belova
