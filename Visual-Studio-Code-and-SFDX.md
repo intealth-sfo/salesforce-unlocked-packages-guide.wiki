@@ -1,12 +1,12 @@
 # Why Visual Studio Code?
 
-Visual Studio Code is a free, cross-platform code editor with a strong plug-in community to extend its capabilities. Salesforce has created plug-ins to work with Visual Studio Code and has become the preferred editor for editing code with SFDX.
+Visual Studio Code (VSCode) is a free, cross-platform code editor with a strong plug-in community to extend its capabilities. Salesforce has created plug-ins to work with Visual Studio Code and has become the preferred editor for editing code with SFDX.
 
 SFDX development is performed in a Scratch Org which is an empty Salesforce Environment; unlike a sandbox, the Scratch Org will have no data in it when it is created. To ensure data is available in a Scratch Org to support development and testing it will have to be scripted in. 
 
 Visual Studio Code can be used by both developers and QA staff alike.
 
-# Configuration
+# VS Code SFDX Setup
 1. Setup [Dev Hub](https://developer.salesforce.com/docs/atlas.en-us.216.0.sfdx_setup.meta/sfdx_setup/sfdx_setup_enable_devhub.htm) and G2P in your Salesforce edition
    1. Navigate to Setup > Settings > Development > Dev Hub
    1. Move the slider to enable Dev Hub and G2P Packaging
