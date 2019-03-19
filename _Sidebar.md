@@ -22,6 +22,6 @@
 # Pipeline Setup
 
   * [Introduction](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Pipeline-Introduction)
-  * Quality Hooks
+  * [Quality Hooks](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Quality-Hooks)
   * Approvals
   * Promotion Automation
