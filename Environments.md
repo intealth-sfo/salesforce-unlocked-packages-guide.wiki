@@ -28,3 +28,8 @@ Assuming a Scrum/Agile approach, development efforts should be short lived, and 
 **Functional Validation > Sandboxes**
 
 Once a change is ready to be promoted, confidence that it will work in a production environment is often a requirement. Having an environment that closely mirrors production (including all related data) is important. 
+
+
+## Next Step 
+
+Continue on to understand [Code Promotion](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Code-Promotion) and how to structure these environments.
