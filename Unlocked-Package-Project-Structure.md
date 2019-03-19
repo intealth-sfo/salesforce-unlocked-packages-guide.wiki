@@ -51,5 +51,6 @@ The great thing about Salesforce DX, is that packages are released independently
 # Resources
 
 * [SFDX Package Development Model Trail](https://trailhead.salesforce.com/content/learn/modules/sfdx_dev_model)
+* [Package Dependency Visualization Tool](https://github.com/afawcett/dependencies-cli/wiki/How-to-untangle-an-Org-into-Packages)
 
 -- Valerie Belova
