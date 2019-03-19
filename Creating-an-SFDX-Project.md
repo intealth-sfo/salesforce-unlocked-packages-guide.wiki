@@ -1,4 +1,6 @@
 ## Creating a Project
+Along with creating a repository for each package, an sfdx project should also be created for each package. The sfdx project along with the repository will live in the same directory. It's important to name the project after the particular package or feature that the team will be working on.
+
 1. In VSCode, navigate to the top row, and select 'Terminal'. A new terminal window should appear at the bottom portion of the screen.
 2. Type in the command `sfdx force:project:create --projectname "Name" --manifest` This will populate the directory with sfdx files
 3. Authorize your provided org, using `sfdx:force:auth:web:login --setdefaultdevhubusername --setalias "Alias"`
