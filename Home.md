@@ -1,5 +1,12 @@
 ## Project Overview: 
-We are going to be testing a possible strategy for Salesforce development, testing, and users involving multiple package versioning, branching, SFDX, and CI/CD.
+
+This wiki details a strategy for Salesforce development and testing involving multiple unlocked packages with guidance on versioning, branching, SFDX, and CI/CD.
+
+It is meant to be a guide for anyone looking to stand up a more complex salesforce project.
+
+The authors of this guide are welcome to feedback and have built this from a lack of guidance available.
+
+Please feel free to add issues or send updates via pull requests.
 
 ## Technical Considerations:
 * [Azure Pipelines](https://docs.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops) -  Continuous integration and continuous delivery (CI/CD) that works with any language, platform, and cloud.
@@ -12,3 +19,4 @@ We are going to be testing a possible strategy for Salesforce development, testi
 * Valerie Belova
 * Dhaval Heruwala
 * Mike Mocarski
+* Patrick Gidich
