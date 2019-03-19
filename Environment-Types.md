@@ -33,3 +33,11 @@ Once a change is ready to be promoted, confidence that it will work in a product
 ## Next Steps
 
 Continue on to understand [Code Promotion](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Code-Promotion) and how to structure these environments.
+
+
+## Resources
+
+Official Salesforce Documentation
+
+* [Scratch Orgs](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_scratch_orgs.htm)
+* [Sandboxes](https://help.salesforce.com/articleView?id=deploy_sandboxes_intro.htm&type=5)
