@@ -6,7 +6,8 @@
 
   * [Configuring VS Code](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Configuring-VS-Code-for-SFDX)
 
-# Unlocked Package Config
+# Unlocked Packages
+  * [Introduction] (https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Unlocked-Package-Guidance)
 
 # Process Guidance
  
