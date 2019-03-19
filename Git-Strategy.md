@@ -1,9 +1,9 @@
 ## Overview:
 A key part of the application lifecycle is defining where the code and related assets for development efforts will live, how they will be versioned, and how to support multiple releases across different components (SFDX packages) as well as multiple projects & team members per component.  This document outlines specific aspects of those different sections of the ALM and how they all work together to support a seamless CI / CD pipeline.  To better build a more complete understanding of how we will leverage GIT and branching, this document has been broken down into four different sections:  
-* Repository Definition / Package Structure
-* Branching Strategy 
+* [Repository Definition / Package Structure](#repository-definition--package-structure)
+* [Branching Strategy](#branching-strategy)
 * Git Roles 
-* CI / CD Integration.  
+* [CI / CD Integration](#continuous-integration--continuous-delivery)  
 
 The aforementioned topics are interrelated and integral to building an understanding on how to will be leverage GIT for development and release; by the end of this document, you should have sufficient understanding of the process to begin building within the framework outlined here.
 
