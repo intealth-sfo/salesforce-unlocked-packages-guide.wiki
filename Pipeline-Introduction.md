@@ -1,5 +1,11 @@
 # Introduction
 
+Creating a pipeline automates many of the activities involved in development and helps to make processes more efficient and increases team throughput.
+
+This section will explore setup and configuration leveraging Azure DevOps.
+
+
+
 ## Technical Considerations
 
 Guidance in this document provides details on some products that the team who developed are familiar with, but the approach would be the same regardless of the tools used.
