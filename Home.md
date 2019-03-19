@@ -2,7 +2,7 @@
 
 ### Goals
 
-This wiki details a strategy for Salesforce development and testing involving multiple unlocked packages with guidance on versioning, branching and CI/CD all enabled through SFDX.
+The purpose of this wiki is to help transition traditional application developers into a the world of SalesForce DX.  In traditional custom application development, you control the code, the database and the systems (in the event you leverage continuous integration / delivery) that package up a deploy your application; The good news is that with SalesForce DX, you still largely have all of those same abilities, they just exist in a slightly different flavor. Developing in SalesForce is fundamentally different from traditional custom application development in a number of ways, but the biggest differences with the advent of SalesForce DX unlocked packages is that the deployable asset that we now move between environments across our SalesForce org is now a SalesForce DX package; Rather than manually tracking changes and migrating them manually (change-set style deployment) we can now build smaller focused components as a standalone SalesForce DX project, which we can version and package, that contains all of the code, data and metadata needed for a successful deployment and progress that asset through all of our different environments.  This document should give you a good understanding of how all of this comes together, making developing in SalesForce DX a much more "developer-best-practices-friendly" environment.
 
 ### Who is this for?
 This approach is not for every Salesforce implementation, and should be carefully considered before undertaking the guidance provided. 
