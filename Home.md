@@ -26,7 +26,7 @@ Guidance in this document provides details on some products that the team who de
 * Visual Studio Code - IDE used in tandem with Salesforce DX plugin to write edit, and deploy code into the repos.
 
 ### Collaborators
-* Valerie Belova
+* [Valerie Belova](https://github.com/valbelova)
 * Dhaval Heruwala
 * Mike Mocarski
 * Patrick Gidich
