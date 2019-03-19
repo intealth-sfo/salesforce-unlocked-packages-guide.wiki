@@ -53,6 +53,7 @@ In these packages you can have components such as:
 **Things that don't work**
 * Shared metadata
 * Shared Objects
+
 **Note:** Use dependencies instead, and reference back to the metadata and objects
 
 ***
