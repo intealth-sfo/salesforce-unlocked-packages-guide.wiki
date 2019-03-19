@@ -1,3 +1,21 @@
+# Strategy
+
+Code promotion is an important activity in a development effort, having a well documented approach to promote code once it's been reviewed and ready to move to production. Typically this involves a few steps along the way, in this guide there have been a few defined stops prior to reaching production.
+
+* Dev/Test Scratch Org
+  * This is where all the work happens, each developer and quality assurance engineer works within their own Scratch Org.
+* Dev/Test Integration Scratch Org
+  * Once a team of developers and their quality assurance engineer feel confident the change is ready for testing, they move the updated package to a integration Scratch Org, the act of moving it to this Scratch Org will help test the deployment process and may uncover issues that the team can resolve.
+* Int Sandbox
+  * This environment is a short-term stop, meant to test the package being installed into an environment that closely resembles production, and is meant to uncover installation errors. Lightweight automated browser testing is run here to ensure that the installation works without issues with production data.
+* QA Sandbox
+  * This environment is meant for full integration testing by the QA team, involving both automated and manual testing.
+* UAT Sandbox
+  * This environment is meant to demonstrate the functionality to key business stakeholders and end users to confirm all fuctionality exhibits expected behaviors.
+* Production
+  * Once in production, the package should work as expected, if not, should be easily reverted back to the prior version.
+
+
 # SFDX: Moving Source & Data Between Orgs
 
 After you convert from source format to metadata format and package metadata from one org, you can release your app in a different org. You can install this in production with `force:package:install`. You can specify tests to run after deployment and indicate whether to roll back the deployment if there are errors.
