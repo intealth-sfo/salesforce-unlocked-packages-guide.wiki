@@ -1,6 +1,6 @@
 # Introduction
 
-Unlocked Packages unlock the ability to divide a Salesforce org into small components that can be versioned and deployed independently. Unlocked packages include metadata (both code and configuration).
+Unlocked Packages unlock the ability to divide a Salesforce org into components that can be versioned and deployed independently. Unlocked packages include metadata (both code and configuration).
 
 > Unlocked Packages enable "Source Code as the Source of Truth"
 
