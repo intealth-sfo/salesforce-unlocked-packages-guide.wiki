@@ -24,5 +24,5 @@ Scratch Orgs only exist for limited time, can be easily created, but are complet
 **Development > Scratch Orgs**
 Assuming a Scrum/Agile approach, development efforts should be short lived, and involve a team including both developers and QA staff. Scratch Orgs marry well with the needs of these teams as it allows developers to work in an isolated environment, and leverage source control as a means of sharing changes with other team members. QA staff can validate changes being made as well as develop automated testing and related test data to exercise the functionality supported in a controlled manner.
 
-**Functional Validation > Sandboxes **
+**Functional Validation > Sandboxes**
 Once a change is ready to be promoted, confidence that it will work in a production environment is often a requirement. Having an environment that closely mirrors production (including all related data) is important. 
