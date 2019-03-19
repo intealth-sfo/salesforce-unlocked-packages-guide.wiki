@@ -1,4 +1,4 @@
-# SFDX Unlocked Package Creation and Management
+# Introduction
 
 SFDX Unlocked Packages unlock the ability to divide your Salesforce org into small packages that you can version and deploy independently.
 
