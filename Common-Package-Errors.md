@@ -11,7 +11,7 @@ When working with package commands, it's not unlikely to run into errors and iss
 **It's possible that the package was created on a different Dev Hub. Authenticate to the Dev Hub org that owns the package, and reference that Dev Hub when running the command**
 * Same as problems from above. You have to recreate all of the packages from your own DevHub, and reference those IDs only.
 
-**This Directory does not contain a valid Salesforce DX project
+**This Directory does not contain a valid Salesforce DX project**
 * This happened if I tried to edit in a path that wasn't correct. Sometimes, when I opened a project, VSCode would open up the repo without the correct path. To fix this I just did "cd .\InsertFolderNameHere"
 * Always double check that you are working in the path where your SFDX project is located
 
