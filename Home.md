@@ -14,7 +14,7 @@ This guide is for the 20% of Salesforce implementations, to support larger teams
 ### How can I contribute?
 The authors of this guide are welcome to feedback and have built this from a lack of guidance available.
 
-Please feel free to add issues or send updates via pull requests.
+Please feel free to add [issues](https://github.com/ECFMG/salesforce-unlocked-packages-guide/issues) or send updates via pull requests.
 
 
 ### Collaborators
