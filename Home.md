@@ -19,6 +19,6 @@ Please feel free to add [issues](https://github.com/ECFMG/salesforce-unlocked-pa
 
 ### Collaborators
 * [Valerie Belova](https://github.com/valbelova)
-* Dhaval Heruwala
+* [Dhaval Heruwala](https://github.com/heruwala)
 * Mike Mocarski
 * [Patrick Gidich](https://github.com/gidich)
