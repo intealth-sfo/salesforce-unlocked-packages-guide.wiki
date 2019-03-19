@@ -16,7 +16,7 @@ Salesforce specific checks are provided by:
  * [CheckMarx](https://www.checkmarx.com/sast-supported-languages/apex-overview-vulnerabilities/)
  * [CodeScan](https://www.code-scan.com/)
  * [PMD](https://pmd.github.io/pmd-6.2.0/pmd_rules_apex.html)
- * [Clayton](https://www.clayton.io/)
+ * [Clayton](https://www.getclayton.com/)
 
 
 Automated Testing 
