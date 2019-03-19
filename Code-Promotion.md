@@ -3,9 +3,9 @@
 Code promotion is an important activity in a development effort, having a well documented approach to promote code once it's been reviewed and ready to move to production can yield greater team throughput. There are often a few steps along the way between development and production, this guide provides prescriptive guidance into what these could mean for your organization prior to reaching production.
 
 * Individual Scratch Org
-  * This is where all the work happens, each developer and quality assurance engineer works within their own individual Scratch Org.
+  * This is where all the work happens, each developer and quality assurance engineer works within their own individual Scratch Org. Developers concentrate on developing unit tests and adding/modifying functionality. Quality assurance engineers can develop automated tests and collaborate with developers in fabricating data to support functional changes.
 * Integration Scratch Org
-  * Once a team including both developers and quality assurance engineers feel confident a change is ready for testing, they move the updated package to an Integration Scratch Org, the act of moving the package to this Scratch Org will help test the deployment process and may uncover issues that the team can resolve.
+  * Once a team including both developers and quality assurance engineers feel confident a change is ready for testing, they move the updated package to an Integration Scratch Org, the act of moving the package to this Scratch Org will help test the deployment process and may uncover issues that the team can resolve. Quality assurance engineers can gate this environment preventing changes from moving forward until the quality meets organizational standards.
 * Integration Sandbox
   * This environment is a short-term stop, meant to test the package being installed into an environment that closely resembles production, and is meant to uncover installation errors. Lightweight automated browser testing is run here to ensure that the installation works without issues with production data.
 * Quality Assurance Sandbox
