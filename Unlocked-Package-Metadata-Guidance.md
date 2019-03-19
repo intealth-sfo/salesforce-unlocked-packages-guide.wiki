@@ -42,6 +42,13 @@ In these packages you can have components such as:
 * Can be tested independently from other components in your org
 * Able to be released independently
 * Source components can only live In one project at a time
+* Object-level metadata should be kept in a base class.
+* Make sure your base class doesn’t account for other shared metadata
+* You don’t have to break up data without a reason
+* If there are deeply intertwined dependencies, include those together.
+* If functionality would be useful to future apps or other parts of the org, maybe consider moving the metadata elsewhere
+* There is no objectively-right method for breaking up metadata
+* Very subjective, should match working styles of team
 
 **Things that don't work**
 * Shared metadata
