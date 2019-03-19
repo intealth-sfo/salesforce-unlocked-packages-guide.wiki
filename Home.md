@@ -29,4 +29,4 @@ Guidance in this document provides details on some products that the team who de
 * [Valerie Belova](https://github.com/valbelova)
 * Dhaval Heruwala
 * Mike Mocarski
-* Patrick Gidich
+* [Patrick Gidich](https://github.com/gidich)
