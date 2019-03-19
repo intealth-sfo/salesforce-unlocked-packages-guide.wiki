@@ -3,11 +3,11 @@
 
 # Dev Machine Setup
 
-[Configuring VS Code](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Configuring-VS-Code-for-SFDX)
+  * [Configuring VS Code](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Configuring-VS-Code-for-SFDX)
 
 # Unlocked Package Config
 
 # Process Guidance
 
-[Code Promotion](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Code-Promotion)
-[GIT Project Structure](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/GIT-Project-Structure)
+  * [Code Promotion](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Code-Promotion)
+  * [GIT Project Structure](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/GIT-Project-Structure)
