@@ -9,7 +9,7 @@ Salesforce provides two types of non-production environments, Sandboxes and Scra
 
 ## Limitations
 
-Each type has unique constraints which defines how these are used:
+Each type of non-production environment has unique constraints which defines how these are used:
 
 **Sandboxes**
 
@@ -26,4 +26,3 @@ Assuming a Scrum/Agile approach, development efforts should be short lived, and 
 
 **Functional Validation > Sandboxes **
 Once a change is ready to be promoted, confidence that it will work in a production environment is often a requirement. Having an environment that closely mirrors production (including all related data) is important. 
-
