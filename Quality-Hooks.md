@@ -23,6 +23,7 @@ Automated Testing 
 All unit tests should be executed for any code written. (Apex) as well as monitor code coverage with each commit
   * Apex 
     * Unit Tests 
+      * Running as part of build: `sfdx force:apex:test:run --resultformat human`
       * Mocks [link](https://andyinthecloud.com/2015/03/29/unit-testing-apex-enterprise-patterns-and-apexmocks-part-2/)
     * Lightning 
       * Linting [link](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/cli_usage.htm) - ensure consistent quality code (code analysis / validation)
