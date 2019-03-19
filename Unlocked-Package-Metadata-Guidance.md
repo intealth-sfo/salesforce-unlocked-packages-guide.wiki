@@ -11,24 +11,33 @@ The following guidance details an approach to structuring packages in a manner t
 ## Package Categorization
 
 ***Breaking up your "Happy Soup"***
-
 The following provides guidance on how to organize the org into SFDX Packages:
 
-### "Base" packages
+### "Base" Packages
 Base packages can be thought of as holding custom objects, and provide data that other packages may depend on. It's important to know that packages can have dependencies, so common functionality should be pushed downwards into these base packages to promote reuse.
-* Common interfaces
-* Responsible for standard Salesforce SObjects
-* Focused on holding all the object-level metadata
-* UI Libraries (including common Lightning Components)
 
-### Custom Packages
-These represent the edges of functionality in the org, and other packages should not reference these as dependencies. Custom packages will often rely on one or more **Base Packages**.
+* Common interfaces
+* Standard Salesforce SObjects
+* object-level metadata
+* UI Libraries (including common Lightning Components)
+* Custom objects 
+* Page layouts 
+* Custom list views
+* Custom or standard fields
+
+### Dependent Packages
+Packages can be dependent on one or more packages. Normally, the more components you include in later packages, the more packages you would have to reference. For example, if you have a package whose code references 3 other packages, those would have to be listed as dependencies.
+In these packages you can have components such as:
+* Apex Services
+* Shared Lightning Components
+* Custom Page Templates
+* Theme images
+* Tabs
+* Permission Sets
 
 ## Package Decomposition
 
-
-
-### Breaking Down Metadata Across Objects
+### Breaking Down Metadata Across Packages
 * A group of related code and customization
 * Can be tested independently from other components in your org
 * Able to be released independently
@@ -37,9 +46,7 @@ These represent the edges of functionality in the org, and other packages should
 **Things that don't work**
 * Shared metadata
 * Shared Objects
-Use dependencies instead
-
-
+**Note:** Use dependencies instead, and reference back to the metadata and objects
 
 ***
 For Questions and Collaboration: [Chatter Page](https://success.salesforce.com/ProfileView?u=0053A00000EDjmFQAT)
