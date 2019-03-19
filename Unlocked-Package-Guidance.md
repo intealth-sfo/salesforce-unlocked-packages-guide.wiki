@@ -116,4 +116,9 @@ Package Root directory empty
 ***
 For Questions and Collaboration: [Chatter Page](https://success.salesforce.com/ProfileView?u=0053A00000EDjmFQAT)
 
+# Resources
+
+Salesforce Trailhead:
+* [Quick Start: Unlocked Packages](https://trailhead.salesforce.com/en/content/learn/projects/quick-start-unlocked-packages)
+
 -- Valerie Belova
