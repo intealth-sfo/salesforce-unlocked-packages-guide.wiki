@@ -11,6 +11,7 @@
 # Unlocked Packages
   * [Introduction](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Unlocked-Package-Guidance)
   * [Creating Unlocked Package](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Create-and-Configure-Unlocked-Packages)
+    * [Package Errors](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Common-Package-Errors)
   * [Project Structure](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Unlocked-Package-Project-Structure)
 
 # Process Guidance
