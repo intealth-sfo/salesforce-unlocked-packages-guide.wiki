@@ -1,5 +1,4 @@
-# Parallel Development in Salesforce: A Modern Approach
-![](https://cdn-images-1.medium.com/max/1000/1*dNdoI053nW-sGvf7e1ZkVQ.jpeg)
+# Introduction
 
 Salesforce Supports 3 Different Development Models:
 
@@ -12,9 +11,14 @@ Salesforce Supports 3 Different Development Models:
 
 For larger and more complex Salesforce development efforts, an approach to support well-established software development best practices is needed. Some of these best practices include modular packages and continuous integration and continuous deployment (CI/CD).
 
+
+# Parallel Development in Salesforce: A Modern Approach
+![](https://cdn-images-1.medium.com/max/1000/1*dNdoI053nW-sGvf7e1ZkVQ.jpeg)
+
+
 ## Packages as Projects
 
-The codebase of the Salesforce org should be broken into multiple projects, this allows each project to be worked on independently.
+The codebase of the Salesforce org should be broken into multiple projects, this allows each unlocked package to be worked on independently.
 
 ### Package Structure
 
