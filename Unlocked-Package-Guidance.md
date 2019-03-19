@@ -1,8 +1,11 @@
 # Introduction
 
-SFDX Unlocked Packages unlock the ability to divide your Salesforce org into small packages that you can version and deploy independently.
+SFDX Unlocked Packages unlock the ability to divide your Salesforce org into small packages that you can version and deploy independently. 
+
+Unlocked packages include metadata (both code and configruation) and are versioned and provide teams flexibility
 
 A package is a container that holds your application components. It allows you to deploy metadata to your org, and organizes metadata within your org.
+
 
 Packages allow for iterative base development. There's flexibility using changes, and metadata can easily be versioned.
 
