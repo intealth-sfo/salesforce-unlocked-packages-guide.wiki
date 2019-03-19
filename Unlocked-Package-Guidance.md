@@ -4,9 +4,9 @@ Unlocked Packages unlock the ability to divide a Salesforce org into components 
 
 > Unlocked Packages enable "Source Code as the Source of Truth"
 
-There is a balance that needs to be defined between making package sizes small enough that changes can move quickly through the development process, but not to small in so much that any change requires multiple packages to need to change.
+There is a balance that needs to be defined between making package sizes small enough that changes can move quickly through the development process, but not so small that any change requires multiple packages to need to change.
 
-The following guidance details an apprach to structuing packages in a manner that best strikes this balance.
+The following guidance details an approach to structuring packages in a manner that best strikes this balance.
 
 ## Package Categorization
 
@@ -15,14 +15,14 @@ The following guidance details an apprach to structuing packages in a manner tha
 The following provides guidance on how to organize the org into SFDX Packages:
 
 ### "Base" packages
-Base packages can be thought as holding custom objects, and provide data that other packages may depend on. It's important to know that packages can have dependencies, so common functionality should be pushed downwards into these base packages to promote reuse.
+Base packages can be thought of as holding custom objects, and provide data that other packages may depend on. It's important to know that packages can have dependencies, so common functionality should be pushed downwards into these base packages to promote reuse.
 * Common interfaces
 * Responsible for standard Salesforce SObjects
 * Focused on holding all the object-level metadata
 * UI Libraries (including common Lightning Components)
 
 ### Custom Packages
-These represent the edges of fucntionality in the org, and other packages should not reference these as dependencies. Custom packages will often rely on one or more **Base Packages**.
+These represent the edges of functionality in the org, and other packages should not reference these as dependencies. Custom packages will often rely on one or more **Base Packages**.
 
 ## Package Decomposition
 
