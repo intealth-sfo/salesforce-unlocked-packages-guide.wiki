@@ -17,4 +17,5 @@
     * [Sandbox Guidance](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Sandbox-Guidance)
   * [Code Promotion](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Code-Promotion)
   * [GIT Strategy](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Git-Strategy)
+  * [Testing Guidance](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Testing-Guidance) 
   
