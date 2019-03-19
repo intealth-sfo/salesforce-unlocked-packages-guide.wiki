@@ -1,16 +1,16 @@
 # Strategy
 
-Code promotion is an important activity in a development effort, having a well documented approach to promote code once it's been reviewed and ready to move to production. Typically this involves a few steps along the way, in this guide there have been a few defined stops prior to reaching production.
+Code promotion is an important activity in a development effort, having a well documented approach to promote code once it's been reviewed and ready to move to production can yield greater team throughput. There are often a few steps along the way between development and production, this guide provides prescriptive guidance into what these could mean for your organization prior to reaching production.
 
-* Dev/Test Scratch Org
-  * This is where all the work happens, each developer and quality assurance engineer works within their own Scratch Org.
-* Dev/Test Integration Scratch Org
-  * Once a team of developers and their quality assurance engineer feel confident the change is ready for testing, they move the updated package to a integration Scratch Org, the act of moving it to this Scratch Org will help test the deployment process and may uncover issues that the team can resolve.
-* Int Sandbox
+* Individual Scratch Org
+  * This is where all the work happens, each developer and quality assurance engineer works within their own individual Scratch Org.
+* Integration Scratch Org
+  * Once a team including both developers and quality assurance engineers feel confident a change is ready for testing, they move the updated package to an Integration Scratch Org, the act of moving the package to this Scratch Org will help test the deployment process and may uncover issues that the team can resolve.
+* Integration Sandbox
   * This environment is a short-term stop, meant to test the package being installed into an environment that closely resembles production, and is meant to uncover installation errors. Lightweight automated browser testing is run here to ensure that the installation works without issues with production data.
-* QA Sandbox
+* Quality Assurance Sandbox
   * This environment is meant for full integration testing by the QA team, involving both automated and manual testing.
-* UAT Sandbox
+* User Acceptance Testing Sandbox
   * This environment is meant to demonstrate the functionality to key business stakeholders and end users to confirm all fuctionality exhibits expected behaviors.
 * Production
   * Once in production, the package should work as expected, if not, should be easily reverted back to the prior version.
