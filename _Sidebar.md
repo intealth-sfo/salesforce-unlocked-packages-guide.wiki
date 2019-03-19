@@ -13,4 +13,4 @@
  
   * [Environment Types](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Environment-Types)
   * [Code Promotion](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Code-Promotion)
-  * [GIT Project Structure](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/GIT-Project-Structure)
+  * [GIT Project Structure](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Unlocked-Package-Project-Structure)
