@@ -21,6 +21,7 @@
   
 # Pipeline Setup
 
+  * Introduction
   * Quality Hooks
   * Approvals
   * Promotion Automation
