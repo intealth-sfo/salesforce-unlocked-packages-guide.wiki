@@ -1,22 +1,32 @@
 # Introduction
 
-SFDX Unlocked Packages unlock the ability to divide your Salesforce org into small packages that can be versioned and deployed independently. 
-
-Unlocked packages include metadata (both code and configuration) and provide teams flexibility by making a subset of functionality within the org portable.
+Unlocked Packages unlock the ability to divide a Salesforce org into small components that can be versioned and deployed independently. Unlocked packages include metadata (both code and configuration).
 
 > Unlocked Packages enable "Source Code as the Source of Truth"
 
-## SFDX Unlocked Package Strategy: Breaking up your "Happy Soup"
+There is a balance that needs to be defined between making package sizes small enough that changes can move quickly through the development process, but not to small in so much that any change requires multiple packages to need to change.
+
+The following guidance details an apprach to structuing packages in a manner that best strikes this balance.
+
+## Package Categorization
+
+***Breaking up your "Happy Soup"***
 
 The following provides guidance on how to organize the org into SFDX Packages:
 
-**"Base" package:**
+### "Base" packages
+Base packages can be thought as holding custom objects, and provide data that other packages may depend on. It's important to know that packages can have dependencies, so common functionality should be pushed downwards into these base packages to promote reuse.
 * Common interfaces
 * Responsible for standard Salesforce SObjects
 * Focused on holding all the object-level metadata
+* UI Libraries (including common Lightning Components)
 
-**Dependencies**
-* By default, when referencing a certain Standard Object, field, or component type, you will generate a prerequisite dependency on your package
+### Custom Packages
+These represent the edges of fucntionality in the org, and other packages should not reference these as dependencies. Custom packages will often rely on one or more **Base Packages**.
+
+## Package Decomposition
+
+
 
 ### Breaking Down Metadata Across Objects
 * A group of related code and customization
@@ -33,6 +43,10 @@ Use dependencies instead
 **Package Version Numbers:**
 * NEXT: increment the build number to the next available for the package
 * LATEST: assign the latest version of the package
+
+
+**Dependencies**
+* By default, when referencing a certain Standard Object, field, or component type, you will generate a prerequisite dependency on your package
 
 **Package Installation Key:**
 * ensures the security of the metadata within the package. Authorized Users are then provided the key
