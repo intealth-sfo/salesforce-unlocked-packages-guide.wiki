@@ -2,7 +2,7 @@
 
 ### Goals
 
-This wiki details a strategy for Salesforce development and testing involving multiple unlocked packages with guidance on versioning, branching, SFDX, and CI/CD.
+This wiki details a strategy for Salesforce development and testing involving multiple unlocked packages with guidance on versioning, branching and CI/CD all enabled through SFDX.
 
 ### Who is this for?
 This approach is not for every Salesforce implementation, and should be carefully considered before undertaking the guidance provided. 
