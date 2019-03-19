@@ -6,6 +6,7 @@
 # Dev Machine Setup
 
   * [VS Code Configuration](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Configuring-VS-Code-for-SFDX)
+  * [Creating the SFDX Project](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Creating-an-SFDX-Project)
 
 # Unlocked Packages
   * [Introduction](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Unlocked-Package-Guidance)
