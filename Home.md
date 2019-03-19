@@ -1,26 +1,24 @@
 ## Project Overview: 
 
-**Goals**
+### Goals
 
 This wiki details a strategy for Salesforce development and testing involving multiple unlocked packages with guidance on versioning, branching, SFDX, and CI/CD.
 
-**Who is this for?**
+### Who is this for?
 This approach is not for every Salesforce implementation, and should be carefully considered before undertaking the guidance provided. 
 
 Martin Fowler has explored the [MonolithFirst](https://martinfowler.com/bliki/MonolithFirst.html) approach, and for many Salesforce implementations may be sufficient.
 
 This guide is for the 20% of Salesforce implementations, to support larger teams looking to stand up and support a more complex Salesforce project.
 
-**How can I contribute?**
+### How can I contribute?
 The authors of this guide are welcome to feedback and have built this from a lack of guidance available.
 
 Please feel free to add issues or send updates via pull requests.
 
+## Technical Considerations
 
-
-
-
-## Technical Considerations:
+Guidance in this document provides details on some products that the team who developed are familiar with, but the approach would be the same irregardless of the tools used.
 * [Azure Pipelines](https://docs.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops) -  Continuous integration and continuous delivery (CI/CD) that works with any language, platform, and cloud.
 * [Azure Repos](https://docs.microsoft.com/en-us/azure/devops/repos/index?view=azure-devops) - Unlimited cloud-hosted private Git and Team Foundation Version Control (TFVC) reports for your project.
 * Azure Boards -  Work tracking with boards, backlogs, team dashboards, and custom reporting.
