@@ -6,14 +6,14 @@ Code promotion is an important activity in a development effort, having a well d
   * This is where all the work happens, each developer and quality assurance engineer works within their own individual Scratch Org. Developers concentrate on developing unit tests and adding/modifying functionality. Quality assurance engineers can develop automated tests and collaborate with developers in fabricating data to support functional changes.
 * Integration Scratch Org
   * Once a team including both developers and quality assurance engineers feel confident a change is ready for testing, they move the updated package to an Integration Scratch Org, the act of moving the package to this Scratch Org will help test the deployment process and may uncover issues that the team can resolve. Quality assurance engineers can gate this environment preventing changes from moving forward until the quality meets organizational standards.
-* Integration Sandbox
-  * This environment is a short-term stop, meant to test the package being installed into an environment that closely resembles production, and is meant to uncover installation errors. Lightweight automated browser testing is run here to ensure that the installation works without issues with production data.
-* Quality Assurance Sandbox
+* Quality Assurance Sandbox (Dev-Pro Sandbox)
   * This environment is meant for full integration testing by the QA team, involving both automated and manual testing.
-* User Acceptance Testing Sandbox
-  * This environment is meant to demonstrate the functionality to key business stakeholders and end users to confirm all fuctionality exhibits expected behaviors.
+* User Acceptance Testing Sandbox(Partial-Full Sandbox)
+  * This environment is meant to demonstrate the functionality to key business stakeholders and end users to confirm all functionality exhibits expected behaviors.
+* Integration Sandbox (Full Sandbox)
+  * This environment is a short-term stop, meant to test the package being installed into an environment that closely resembles production, and is meant to uncover installation errors. Lightweight automated browser testing is run here to ensure that the installation works without issues with production data.
 * Production
-  * Once in production, the package should work as expected, if not, should be easily reverted back to the prior version.
+  * Once in production, the package should work as expected and if not, should be easily reverted back to the prior version.
 
 
 # SFDX: Moving Source & Data Between Orgs
@@ -41,8 +41,6 @@ After you convert from source format to metadata format and package metadata fro
 * The `source:deploy` command works differently from source:push for scratch orgs. The source you deploy overwrites the corresponding metadata in your org, similar to running `source:push` with the — force option. To deploy metadata that’s in the metadata format, use `force:mdapi:deploy`.
 * `Source:push` and `source:retrieve` are used to keep the org and sandbox up to date in terms of branching. Source:deploy and source:retrieve are used to actually push the metadata to another sandbox / environment.
 
-Deploy Changes to a Sandbox for Validation | Salesforce DX Developer Guide | Salesforce Developers
-
 ### Working with package.xml:
 **The following elements can be defined in package.xml:**
 * `<fullName>` contains the name of the server-side package. If no `<fullName>` exists, this is a client-side unpackagedpackage.
@@ -53,15 +51,6 @@ Deploy Changes to a Sandbox for Validation | Salesforce DX Developer Guide | Sal
 * `<version>` is the API version number that’s used when the .zip file is deployed or retrieved.
 * The manifest file defines the components that you’re trying to retrieve or deploy and the API version used for the deployment or retrieval.
 * To delete components before adding or updating other components, create a manifest file that’s named **destructiveChangesPre.xml** and include the components to delete.
-
-### Preventing Bad Data
-* Object-level metadata should be kept in a base class.
-* Make sure your base class doesn’t account for other shared metadata
-* You don’t have to break up data without a reason
-* If there are deeply intertwined dependencies, include those together.
-* If functionality would be useful to future apps or other parts of the org, maybe consider moving the metadata elsewhere
-* There is no objectively-right method for breaking up metadata
-* Very subjective, should match working styles of team
 
 ### For SFDX Questions and Discussions:
 [Chatter Profile](https://success.salesforce.com/ProfileView?u=0053A00000EDjmFQAT)
