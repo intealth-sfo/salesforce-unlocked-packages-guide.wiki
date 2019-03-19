@@ -8,6 +8,15 @@ The authors of this guide are welcome to feedback and have built this from a lac
 
 Please feel free to add issues or send updates via pull requests.
 
+
+## Developer Machine Setup
+
+[Configuring VS Code for SFDX](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Configuring-VS-Code-for-SFDX)
+
+## SFDX Guidance
+
+
+
 ## Technical Considerations:
 * [Azure Pipelines](https://docs.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops) -  Continuous integration and continuous delivery (CI/CD) that works with any language, platform, and cloud.
 * [Azure Repos](https://docs.microsoft.com/en-us/azure/devops/repos/index?view=azure-devops) - Unlimited cloud-hosted private Git and Team Foundation Version Control (TFVC) reports for your project.
