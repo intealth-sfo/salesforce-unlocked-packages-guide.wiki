@@ -19,3 +19,8 @@
   * [GIT Strategy](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Git-Strategy)
   * [Testing Guidance](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Testing-Guidance) 
   
+# Pipeline Setup
+
+  * Quality Hooks
+  * Approvals
+  * Promotion Automation
