@@ -18,7 +18,8 @@ This json file will contain the instructions for scratch org creation. Normally,
 
 SFDX development is performed in a Scratch Org which is an empty local Salesforce environment.
 
-1. `sfdx force:org:create --definitionfile "config/project-scratch-def.json" --setalias "Alias"`
+1. Create a Scratch Org from project-scratch-def.json  
+`sfdx force:org:create --definitionfile "config/project-scratch-def.json" --setalias "Alias"`
 2. `sfdx force:source:push` to push the project source into the scratch org
 3. `sfdx force:package:install --package` to install all of the packages into the org. Make sure to install in dependency order.
 4. `sfdx force:user:permset: assign ---permsetname "Permission"` allows the scratch org to access data that is limited to the hub.
