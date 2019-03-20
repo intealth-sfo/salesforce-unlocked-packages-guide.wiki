@@ -14,7 +14,7 @@ Getting a workstation setup with VSCode and configured for Salesforce developmen
 
 # Salesforce SFDX Setup
 
-Salesforce needs to be configured to enable SFDX
+Salesforce needs to be configured to enable SFDX. This is a one-time setup for the Developer org.
 
 1. Setup [Dev Hub](https://developer.salesforce.com/docs/atlas.en-us.216.0.sfdx_setup.meta/sfdx_setup/sfdx_setup_enable_devhub.htm) and G2P in your Salesforce edition
    1. Navigate to Setup > Settings > Development > Dev Hub
