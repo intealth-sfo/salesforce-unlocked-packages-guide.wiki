@@ -1,5 +1,5 @@
 ## Creating and Configuring Unlocked Package
-Managing packages in their sfdx-project.json file is a vital part of the development process.
+Managing packages in their sfdx-project.json file is a vital part of the development process. The process of involving dependencies, versioning, and installation can all become very confusing. This page breaks down the process in a digestible way, so that you can easily create, version, and install packages.
 
 **Package Version Numbers:**
 * NEXT: increment the build number to the next available for the package
