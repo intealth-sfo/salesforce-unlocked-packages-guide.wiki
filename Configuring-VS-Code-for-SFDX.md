@@ -21,9 +21,6 @@ Getting a workstation setup with VSCode and configured for Salesforce developmen
 
 # Resources
 
-
-**Note:** A good template to use when making a project from scratch: https://github.com/sfdx-isv/sfdx-falcon-template
-
 * [Salesforce Visual Studio Code Extensions Home Page](https://developer.salesforce.com/tools/extension_vscode)
 
 Trailhead Module:
