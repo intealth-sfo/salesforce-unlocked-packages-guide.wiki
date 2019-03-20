@@ -15,6 +15,8 @@ This json file will contain the instructions for scratch org creation. Normally,
 * **Note:** For more information about the scratch org definition file: Visit [Here](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_scratch_orgs_def_file.htm)
 
 **The First Scratch Org**
+SFDX development is performed in a Scratch Org which is an empty local Salesforce environment; unlike a sandbox, the Scratch Org will have no data in it when it is created. To ensure data is available in a Scratch Org to support the development and testing efforts data will have to be scripted in, fortunately, Salesforce provides capabilities to support this.
+
 1. `sfdx force:org:create --definitionfile "config/project-scratch-def.json" --setalias "Alias"`
 2. `sfdx force:source:push` to push the project source into the scratch org
 3. `sfdx force:package:install --package` to install all of the packages into the org. Make sure to install in dependency order.
