@@ -1,5 +1,7 @@
 # Sandboxes: Create, Clone, and Edit
 
+A sandbox is a copy of your production organization. You can create multiple copies of your organization in separate environments for different purposes such as development, testing, and training, without compromising the data and applications in your production organization. Different types of sandboxes have different refresh intervals, meaning they cannot be replaced for a set amount of days. It is important to be mindful of which sandbox is being used for which process. This guide explores basic sandbox information, and practices. 
+
 ## Sandbox General Information
 **Note From QA Strat:**
 * Unit Tests and Apex Tests: Scratch Orgs
@@ -63,3 +65,9 @@ A sandbox can be cloned to save time. Instead of pulling source from the product
 3. Enter a Name
 4. confirm that the sandbox name selected in the Create From dropdown is the sandbox you want to use as your source org.
 Click Next, then Create
+
+
+***
+### For More Information Regarding Sandboxes:
+
+Salesforce's Sandbox Guide & Documentation: [Here](https://help.salesforce.com/articleView?id=create_test_instance.htm&type=5)
