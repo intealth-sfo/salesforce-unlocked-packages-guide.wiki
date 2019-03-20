@@ -2,8 +2,6 @@
 
 Visual Studio Code (VSCode) is a free, cross-platform code editor with a strong plug-in community which extends its capabilities. Salesforce has created plug-ins to work with VSCode and has become the preferred editor for editing code with SFDX.
 
-SFDX development is performed in a Scratch Org which is an empty Salesforce environment; unlike a sandbox, the Scratch Org will have no data in it when it is created. To ensure data is available in a Scratch Org to support the development and testing efforts data will have to be scripted in, fortunately, Salesforce provides capabilities to support this.
-
 Visual Studio Code can be used by both developers and QA staff alike.
 
 # VS Code SFDX Setup
