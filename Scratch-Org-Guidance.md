@@ -1,4 +1,7 @@
 # Management of Scratch Orgs
+
+The scratch org is a source-driven and disposable deployment of Salesforce code and metadata. They are great for temporary deployments, peer review, enhanced test coverage, and automation.
+
 **You might spin up a new scratch org when you want to:**
 * Start a new project
 * Start a new feature branch
