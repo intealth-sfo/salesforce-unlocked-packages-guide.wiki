@@ -1,9 +1,9 @@
 # QA Automated Testing and Developer Unit Testing
 
 ## SFDX Testing Decisions
-Unit Tests and Apex Tests: Scratch Orgs
-QA Feature Tests and Regression Tests: Dev-Pro Sandbox
-Staging and user-acceptance testing: Partial-Full sandbox
+* Unit Tests and Apex Tests: Scratch Orgs
+* QA Feature Tests and Regression Tests: Dev-Pro Sandbox
+* Staging and user-acceptance testing: Partial-Full sandbox
 
 ## Tasks
 1. Create Developer Environments 
@@ -53,8 +53,8 @@ Best Practices:
 
 
 ### Sample Flow
-* Bob the Builder just developed an feature and he sends it to the develop branch. QA tester, Oscar, pulls into his environment, and runs the script that creates a scratch org, and runs the apex tests. Next, he pushes the application to the Partial Copy Sandbox, and runs his regression and features tests in the sandbox. When Oscar feels like the application passed all his tests, he then pushes to the Full sandbox for UAT testing.
-* Tester Megan Goes into the Full Sandbox, and goes about UAT testing. She spins up some user accounts, and works on using the application. When she feels like the application passes her user tests, she sends it off to the production org. This happens after the packages have been updated and installed.
+* Bob the Builder just developed a feature and he sends it to the develop branch. QA tester, Oscar, pulls into his environment, and runs the script that creates a scratch org and runs the apex tests. Next, he pushes the application to the Partial Copy Sandbox, and runs his regression and features tests in the sandbox. When Oscar feels like the application passed all his tests, he then pushes to the Full sandbox for UAT testing.
+* Tester Megan Goes into the Full Sandbox, and goes about UAT testing. She spins up some user accounts and works on using the application. When she feels like the application passes her user tests, she sends it off to the production org. This happens after the packages have been updated and installed.
 * Carl, QA tester, is testing the application when the apex code coverage reaches 70%. The application cannot be passed further, so he lets the developer know, and deletes his scratch org.
 
 -- Valerie Belova
