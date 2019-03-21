@@ -5,6 +5,12 @@ Visual Studio Code (VSCode) is a free, cross-platform code editor with a strong 
 Visual Studio Code can be used by both developers and QA staff alike.
 
 # VS Code SFDX Setup
+### Prerequisites
+1. Java 8 Platform, Standard Edition Development Kit
+Some features in Salesforce Extensions for VS Code depend upon the [Java 8 Platform](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), Standard Edition Development Kit (JDK).
+2. Install the Salesforce [CLI](https://developer.salesforce.com/tools/sfdxcli)
+
+### Download VS Code
 
 Getting a workstation setup with VSCode and configured for Salesforce development is a straightforward approach, the steps below outline what is needed to perform regardless if the developer or quality assurance engineer is running on a PC or a Mac.
 
@@ -25,6 +31,7 @@ Salesforce needs to be configured to enable SFDX. This is a one-time setup for t
 # Resources
 
 * [Salesforce Visual Studio Code Extensions Home Page](https://developer.salesforce.com/tools/extension_vscode)
+* [Salesforce CLI Installation Instructions](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_install_cli.htm#sfdx_setup_install_cli)
 
 Trailhead Module:
 * [Quick Start: Visual Studio Code for Salesforce Development](https://trailhead.salesforce.com/content/learn/projects/quickstart-vscode-salesforce)
