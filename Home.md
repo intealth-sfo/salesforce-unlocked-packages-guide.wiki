@@ -11,7 +11,7 @@ It is important to understand that there are massive and varying scales of Sales
 
 Martin Fowler has explored the [MonolithFirst](https://martinfowler.com/bliki/MonolithFirst.html) approach, and for many small scale companies, this approach may be sufficient. 
 
-This guide is designed for larger teams looking to stand up and support a more complex Salesforce project.
+This guide is designed for larger, more enterprise level teams looking to stand up and support a more complex Salesforce project that would likely benefit from concepts like continuous integration and a more structured, component-based, development paradigm.
 
 ### Resources
 Before beginning, it may be a good idea to go through [this trailhead trail](https://trailhead.salesforce.com/content/learn/trails/sfdx_get_started). It takes you through the fundamentals of SFDX, so that you can gain an understanding of the general processes, and terminology that comes with using sfdx.
