@@ -21,11 +21,12 @@
      * [Handling Secure Data](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Hiding-Secure-Data-in-Sandboxes)
 
 # Developer Resources
-  * SFDX Package Development
-    * [Introduction](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Unlocked-Package-Metadata-Guidance)
-    * [Creating Unlocked Package](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Create-and-Configure-Unlocked-Packages)
-      * [Package Errors](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Common-Package-Errors)
-    * [Project Structure](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Unlocked-Package-Project-Structure)
-  * Developer Machine Setup
-    * [VS Code Configuration](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Configuring-VS-Code-for-SFDX)
-    * [Creating the SFDX Project](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Creating-an-SFDX-Project)
+**SFDX Package Development**
+* [Introduction](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Unlocked-Package-Metadata-Guidance)
+* [Creating Unlocked Package](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Create-and-Configure-Unlocked-Packages)
+  * [Package Errors](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Common-Package-Errors)
+* [Project Structure](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Unlocked-Package-Project-Structure)
+
+**Developer Machine Setup**
+* [VS Code Configuration](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Configuring-VS-Code-for-SFDX)
+* [Creating the SFDX Project](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Creating-an-SFDX-Project)
