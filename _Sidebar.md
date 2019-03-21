@@ -24,7 +24,7 @@
   * SFDX Package Development
     * [Introduction](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Unlocked-Package-Metadata-Guidance)
     * [Creating Unlocked Package](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Create-and-Configure-Unlocked-Packages)
-    * [Package Errors](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Common-Package-Errors)
+      * [Package Errors](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Common-Package-Errors)
     * [Project Structure](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Unlocked-Package-Project-Structure)
   * Developer Machine Setup
     * [VS Code Configuration](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Configuring-VS-Code-for-SFDX)
