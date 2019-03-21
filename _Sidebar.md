@@ -1,5 +1,5 @@
 # Introduction
-  * [Overview](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki)
+  * [Project Overview](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki)
 
 # Process Guidance
   * [Development Models](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Salesforce-Development-Models)
