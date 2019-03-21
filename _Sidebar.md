@@ -19,6 +19,7 @@
  
   * [Environment Types](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Environment-Types)
     * [Sandbox Guidance](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Sandbox-Guidance)
+      * [Handling Secure Data](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Hiding-Secure-Data-in-Sandboxes)
     * [Scratch Org Guidance](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Scratch-Org-Guidance)
   * [Code Promotion](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Code-Promotion)
   * [Git Strategy](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Git-Strategy)
