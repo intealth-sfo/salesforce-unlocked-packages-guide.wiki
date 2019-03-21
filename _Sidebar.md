@@ -1,7 +1,7 @@
 # Introduction
   * [Project Overview](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki)
 
-# Process Guidance
+# Lifecycle Guidance
   * [Development Models](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Salesforce-Development-Models)
   * [Git Strategy](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Git-Strategy)
   * [Development Guidance](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Development-Strategy-&-Workflow)
