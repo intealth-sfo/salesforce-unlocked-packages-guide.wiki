@@ -14,7 +14,7 @@
   * Approvals
   * Promotion Automation
 
-# Infrastructure & Environments
+# Supporting Infrastructure & Environments
   * [Environment Types](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Environment-Types)
      * [Scratch Org Guidance](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Scratch-Org-Guidance)
      * [Sandbox Guidance](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Sandbox-Guidance)
