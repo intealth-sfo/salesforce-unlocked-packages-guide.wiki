@@ -8,7 +8,7 @@
   * [Testing Guidance](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Testing-Guidance)
   * [Code Promotion](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Code-Promotion)
 
-# SalesForce DX Packages & CI / CD
+# SalesForce DX & CI/CD
   * [Introduction](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Pipeline-Introduction)
   * [Quality Hooks](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Quality-Hooks)
   * Approvals
