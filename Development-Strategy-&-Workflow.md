@@ -8,20 +8,14 @@ This has been outlined here for more information:
 ## Work Initiation:
 At the start of any project (feature development), there should be a kick-off meeting where the developers get the chance to question the business analysts and project managers about the work being requested.  There will be some high-level design needed to understand and assess what SalesForce DX package(s) will be affected by the business request and then an impact analysis and rough estimate can be given.  Being as we are agile, we should then create a backlog of all of the work required to deliver the requested feature and prioritize the work items for our initial few sprints.  As part of a "sprint 0" effort, there are a few "scaffolding" type steps we need to get in place before the work can begin - these are as follows:
 1. New SFDX Project Development:
-   * Creation of the initial AzureDevOps repository for the SFDX project along with the required branches.
-     * **TBD: Roles, who can do this?**
-     * **TODO: Detail steps - Mike**
-   * Creation of initial SalesForce DX project for the component.
-     * **TBD: Who should do this?  Does it matter?**
-       * Developer Teams can delegate this job to someone. It's all up to the dev teams
+   * Creation of the initial AzureDevOps repository for the SFDX project along with the required branches - this should probably be handled by your team lead, but the role here is completely up to you and your team.
+   * Creation of initial SalesForce DX project for the component - this should be created by your team / project lead as the structure of the project and any dependencies should be considered from the start of the project and who would be better than your team lead to set that up.
      * Instructions for creating the SFDX Project: [Detailed Here](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Creating-an-SFDX-Project)
-       * [SFDX Complex Project Template](https://github.com/ECFMG/sfdx-falcon-template) - good template to use, instructions in link
-   * Creation of initial CI/CD AzureDevOps pipeline.
-     * **TBD: Roles, who can do this?**
+       * [SFDX Complex Project Template](https://github.com/ECFMG/sfdx-falcon-template) - a good template to use, instructions in link
+   * Creation of initial CI/CD AzureDevOps pipeline - ideally, to help the work flow smoothly all members of the team should know what's involved in creating a pipeline to avoid bottlenecks, but a central role, primarily the team / project lead should handle this initial setup.
      * **TODO: Detail steps to create new CI/CD pipeline - Dhaval**
 1. All SFDX Project Development:
-   * Creation of a feature branch off of development for the newly defined effort.
-     * **TODO: Detail what and how - Mike**
+   * Creation of a feature branch off of development for the newly defined effort - your team lead or repository / project owner should handle the branch creation since they will also handle the merging & tagging of future production releases, so ensuring the branches are created correctly is important.
       * Data design session: Assuming we will be needing data for a given feature, we should first look into how we will need to structure the data to support it. Out of this session, we will deliver the following:
 	* Data structure impact analysis: Impacts to existing data types & detail any new data types.
 	* Initial data scripts to populate the data for test purposes.
