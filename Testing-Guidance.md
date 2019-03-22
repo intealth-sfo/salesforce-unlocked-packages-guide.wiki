@@ -65,4 +65,5 @@ Best Practices:
 
 * Apex Testing Trailhead: https://trailhead.salesforce.com/en/content/learn/modules/apex_testing
 * Apex Developer Guide: https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing.htm
+
 -- Valerie Belova
