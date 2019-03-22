@@ -4,6 +4,8 @@ When moving data to sandboxes, and copying production data, it's important to hi
 * Use the SandboxPostCopyInterface and write your own apex class that implements method runApexClass(context). This can kick off a batch class to do the anonymization. allows you to run an Apex class as soon as the sandbox is refreshed. Use that class to run a batch class that makes your data encrypted.
 * Vendor appexchange solution like OwnBackup
 https://appexchange.salesforce.com/listingDetail?listingId=a0N30000007p6RYEAY
+* Informatica has a product for managing sandboxes and cleaning data
+https://blogs.informatica.com/2018/02/08/choose-informatica-cloud-test-data-management-for-your-salesforce-security-model/#fbid=YSF_UYEgXDd
 * Create permissions so non-admins can't see that stuff
 * On the standard user object, create an encrypted custom field to store the user's Social Security number. Set the field's Mask Type attribute to hide the first five digits of the social security number, and add field-level help to inform users of the required format. Then, create a validation rule that uses the REGEX() function to verify that the value of the custom field is in the correct format. Finally, create a new custom profile that allows a select group of users to the see the Social Security numbers unmasked.
   * For more information, visit [here](https://developer.secure.force.com/cookbook/recipe/storing-and-displaying-confidential-information) 
