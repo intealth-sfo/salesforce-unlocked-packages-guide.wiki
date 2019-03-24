@@ -11,13 +11,13 @@ We'll explore that further in this page.
 
 ## Tasks
 1. Create Developer Environments 
-2. Develop using web and local tools 
-3. Migrate changes to integration environment 
+2. Develop using the web and local tools 
+3. Migrate changes to the integration environment 
 4. Test 
 5. Migrate changes to UAT environment 
 6. Perform user-acceptance testing 
-7. Migrate changes to staging environment 
-8. Replicate production changes in staging environment 
+7. Migrate changes to the staging environment 
+8. Replicate production changes in the staging environment 
 9. Schedule the release
 
 
@@ -42,7 +42,7 @@ Best Practices:
   * Can be called with more than one object-- aim for 10-20.
   * Aim to make sure it 'works' - not to test limits
 * Plan ahead Refresh your sandbox when it makes sense for the project
-* Build in Assert methods into your test 
+* Build-in Assert methods into your test 
   * System.Assert(expect, actual, 'friendly message')
     * Helps you find what went wrong in test failure
 * Use Test.startTest and Test.stopTest commands.  Gives you a new set of governor limits, and runs any asynchronous code
@@ -63,7 +63,7 @@ Best Practices:
 
 ### Resources
 
-* Apex Testing Trailhead: https://trailhead.salesforce.com/en/content/learn/modules/apex_testing
-* Apex Developer Guide: https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing.htm
+* [Apex Testing Trailhead](https://trailhead.salesforce.com/en/content/learn/modules/apex_testing)
+* [Apex Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing.htm)
 
 -- Valerie Belova
