@@ -14,7 +14,7 @@ Martin Fowler has explored the [MonolithFirst](https://martinfowler.com/bliki/Mo
 This guide is designed for larger, more enterprise-level teams looking to stand up and support a more complex Salesforce project that would likely benefit from concepts like continuous integration and a more structured, component-based, development paradigm.
 
 ### Resources
-Before beginning, it may be a good idea to go through [this trailhead trail](https://trailhead.salesforce.com/content/learn/trails/sfdx_get_started). It takes you through the fundamentals of SFDX, so that you can gain an understanding of the general processes, and terminology that comes with using sfdx.
+Before beginning, it may be a good idea to go through [the SFDX trailhead trail](https://trailhead.salesforce.com/content/learn/trails/sfdx_get_started). It takes you through the fundamentals of SFDX, so that you can gain an understanding of the general processes, and terminology that comes with using sfdx.
 
 ### How can I contribute?
 The authors of this guide are welcome to feedback and have built this from a lack of guidance available.
