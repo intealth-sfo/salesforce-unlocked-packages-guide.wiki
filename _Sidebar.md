@@ -37,3 +37,6 @@
 
 * [VS Code Configuration](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Configuring-VS-Code-for-SFDX)
 * [Creating the SFDX Project](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Creating-an-SFDX-Project)
+
+**Extras**
+* [Additional External Resources](https://github.com/ECFMG/salesforce-unlocked-packages-guide/wiki/Additional-Resources)
