@@ -1,6 +1,7 @@
 
 ## DevOps Resources
 
+* [Saleasforce CLI release notes](https://developer.salesforce.com/media/salesforce-cli/releasenotes.html)
 * [Kitchener Salesforce Developer Group Event: Introduction to DevOps with Salesforce DX](https://youtu.be/jt_AB3g6mb4)
 
 ## Architectural Design Patterns
